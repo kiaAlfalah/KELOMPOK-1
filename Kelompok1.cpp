@@ -10,7 +10,7 @@ cout << endl;cout << endl;
 cout << "Nama anggota : " << endl;
 cout << "Reval Fillah Shahada (2517051072)" << endl;
 cout << "Juanda Virgo Matanari (2517051077)" << endl;
-cout << "Ghulaman Zakia (25170510..)" << endl;
+cout << "Ghulaman Zakia (2517051069)" << endl;
 cout << "Jonatan adi sigma (25170510..)" << endl;
 cout << endl; cout << endl;
 
@@ -99,6 +99,8 @@ break;
 }
 
 } while (a<=12 && a>=0);
+
+
 
 return 0;
 }
