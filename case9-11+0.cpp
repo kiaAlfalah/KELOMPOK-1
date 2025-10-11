@@ -1,6 +1,13 @@
 #include <iostream>
 using namespace std;
 int main() {
+int a;
+int angka1, angka2;
+double angka3, angka4;
+int faktor;
+int hasil;
+string kalimat[10];
+   
    case 9:
 cout << "Masukan angka untuk diakar" << endl;
 cin >> angka1;
