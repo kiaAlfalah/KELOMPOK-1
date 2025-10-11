@@ -44,6 +44,9 @@ double angka3, angka4;
 int faktor;
 int hasil;
 string kalimat[10];
+double total = 0;
+int angka;
+double rata2 = total / angka1;
 
 do {
     cout << endl; cout << endl;
@@ -52,7 +55,8 @@ do {
     cout << "Pilih Menu: ";
     cin >> a;
 
-    switch (a) {
+switch (a) {
+
 case 1:
 cout << "Masukkan Angka Pertama: ";
 cin >> angka1; 
@@ -96,7 +100,8 @@ for(int i = 1; i <= angka2; i++) {
 }
 cout << "Hasil dari " << angka1 << "^" << angka2 << " = " << hasil << endl;
 break;
-}
+
+
 case 6:
 cout << "Masukan angka yang ingin dicari nilai sin-nya" << endl;
 cin >> angka1;
@@ -120,11 +125,6 @@ cout << "Masukan angka untuk diakar" << endl;
 cin >> angka1;
 cout << "Hasil dari akar dari " << angka1 << " adalah " << sqrt(angka1) << endl;
 break;
-case 9:
-cout << "Masukan angka untuk diakar" << endl;
-cin >> angka1;
-cout << "Hasil dari akar dari " << angka1 << " adalah " << sqrt(angka1) << endl;
-break;
 
 case 10:
 cout << "Masukan angka untuk faktorial" << endl;
@@ -135,24 +135,27 @@ faktor *= i;
 cout << endl;
 }
 cout << "Hasil faktorial dari " << angka1 << " adalah : " << faktor;
-co
-ut << endl;
+cout << endl;
 break;
 
 case 11:
 cout << "Masukan angka untuk rata rata " << endl;
 cin >> angka1;
 
-double total = 0, angka;
-
 for (int i = 1; i <= angka1; i++) {
     cout << "Masukan angka ke-" << i+1 << " : ";
     cin >> angka;
     total += angka;
 }
-double rata2 = total / angka1;
-cout << "Rata-rata dari " << angka1 << " angka tersebut adalah " << rata2 << endl;
 
+cout << "Rata-rata dari " << angka1 << " angka tersebut adalah " << rata2 << endl;
+break;
+
+case 0:
+cout << "Terimakasih telah menggunakan kalkulator kami :)" << endl;
+return 0;
+
+}
 } while (a<=12 && a>=0);
 
 
