@@ -1,11 +1,11 @@
 # PROJEK KALKULATOR ILMIAH SEDERHANA
 
-kalkulator ilmiah dengan sistem sederhana 
-nama kelompok :
-Reval Fillah Shahada
-Juanda Virgo Matanari
-Ghulaman Zakia
-Jonathan Adi A.
+## Nama Kelompok
+
+- Reval Fillah Shahada
+- Juanda Virgo Matanari
+- Ghulaman Zakia
+- Jonathan Adi A.
 
 ## Daftar Opsi Pilihan Kalkulator
 - Petambahan
@@ -20,4 +20,14 @@ Jonathan Adi A.
 - Faktorial
 - Rata - Rata
 
-- 
+## Aplikasi yang Kami gunakan
+- Vscode & Termux
+  untik membuat dan mengedit kode blok
+  
+- Github dan Git
+  Sarana untuk mempermudah projek
+
+## Harapan
+Semoga kode dapat dijalankan dengan baik dan dengan hasil yang terbaik 
+
+# 🔥🔥🔥🔥🔥
