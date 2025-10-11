@@ -143,7 +143,7 @@ cout << "Masukan angka untuk rata rata " << endl;
 cin >> angka1;
 
 for (int i = 1; i <= angka1; i++) {
-    cout << "Masukan angka ke-" << i+1 << " : ";
+    cout << "Masukan angka ke-" << i << " : ";
     cin >> angka;
     total += angka;
 }
