@@ -22,7 +22,7 @@
 
 ## Aplikasi yang Kami gunakan
 - Vscode & Termux
-  untik membuat dan mengedit kode blok
+  untuk membuat dan mengedit kode blok
   
 - Github dan Git
   Sarana untuk mempermudah projek
