@@ -7,6 +7,12 @@ double angka3, angka4;
 int faktor;
 int hasil;
 string kalimat[10];
+   do {
+    cout << endl; cout << endl;
+    menu();
+    cout << endl; cout << endl;
+    cout << "Pilih Menu: ";
+    cin >> a;
    
    case 9:
 cout << "Masukan angka untuk diakar" << endl;
