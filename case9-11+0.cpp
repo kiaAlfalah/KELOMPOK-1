@@ -13,7 +13,7 @@ string kalimat[10];
     cout << endl; cout << endl;
     cout << "Pilih Menu: ";
     cin >> a;
-   
+switch (a) {   
    case 9:
 cout << "Masukan angka untuk diakar" << endl;
 cin >> angka1;
