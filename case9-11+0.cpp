@@ -33,7 +33,7 @@ cin >> angka1;
 
 doble total = 0, angka;
 
-for (int i = 0; i <= angka1; i++) {
+for (int i = 1; i <= angka1; i++) {
     cout << "Masukan angka ke-" << i+1 << " : ";
     cin >> angka;
     total += angka;
